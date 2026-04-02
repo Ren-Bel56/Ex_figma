@@ -20,7 +20,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 1.0,
     category: "outils de charpentier",
     rating: 4.5,
-    image: "/documents/collection_outtils-1/images/outils 1 à 6.jpg",
+    image: "./Users/reneguichard/Documents/collection_outils-1/images/outils 1 à 6.jpg",
     description: "outils compats"
   },
   {
@@ -29,7 +29,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 24.99,
     category: "charpentier",
     rating: 4.2,
-    image: "/documents/collection_outtils-1/images/outils 7 à 10.jpg",
+    image: "./Users/reneguichard/Documents/collection_outils-1/images/outils 7 à 10.jpg",
     description: "compas"
   },
   {
@@ -38,7 +38,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 199.99,
     category: "charpentier",
     rating: 4.7,
-    image: "/documents/collection_outtils-1/images/outils 11 à 15.jpg",
+    image: "./Users/reneguichard/Documents/collection_outils-1/images/outils 11 à 15.jpg",
     description: "outils compas"
   },
   {
@@ -47,7 +47,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 12.99,
     category: "bucheron",
     rating: 4.3,
-    image: "/documents/collection_outtils-1/images/outils 16 à 21.jpg",
+    image: "./Users/reneguichard/Documents/collection_outils-1/images/outils 16 à 21.jpg",
     description: "outils haches"
   },
   {
@@ -56,7 +56,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 89.99,
     category: "Accessories Compagnons",
     rating: 4.6,
-    image: "/documents/collection_outtils-1/images/outils 22.jpg",
+    image: "/Users/reneguichard/Documents/collection_outils-1/images/outils 22.jpg",
     description: "Canne de compagnon"
   },
   {
@@ -65,7 +65,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 34.99,
     category: "outils ebeniste",
     rating: 4.4,
-    image: "/documents/collection_outtils-1/images/outils 23.jpg",
+    image: "./Users/reneguichard/Documents/collection_outils-1/images/outils 23.jpg",
     description: "Rabbot"
   },
   {
@@ -74,7 +74,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 19.99,
     category: "Bucherons",
     rating: 4.8,
-    image: "/documents/collection_outtils-1/images/outils 24.jpg",
+    image: "./Users/reneguichard/Documents/collection_outils-1/images/outils 24.jpg",
     description: "Cerpe de bucherons"
   },
   {
@@ -83,7 +83,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 29.99,
     category: "ebeniste",
     rating: 4.1,
-    image: "/documents/collection_outtils-1/images/outils 25.jpg",
+    image: "./Users/reneguichard/Documents/collection_outils-1/images/outils 25.jpg",
     description: "rabot en forme de sabot"
   },
   {
@@ -92,7 +92,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 59.99,
     category: "Tonnelier",
     rating: 4.3,
-    image: "/documents/collection_outtils-1/images/outils 26.jpg",
+    image: "./Users/reneguichard/Documents/collection_outils-1/images/outils 26.jpg",
     description: "compats de tonnelier"
   },
   {
@@ -101,7 +101,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 45.99,
     category: "Mareéhal férrant",
     rating: 4.5,
-    image: "/documents/collection_outtils-1/images/outils 27 à 36.jpg",
+    image: "./Users/reneguichard/Documents/collection_outils-1/images/outils 27 à 36.jpg",
     description: "Boutoires outils pour  maréchal férrant"
   },
   {
@@ -110,7 +110,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 69.99,
     category: "Boucherie",
     rating: 4.4,
-    image: "/documents/collection_outtils-1/images/outils 37.jpg",
+    image: "/Users/reneguichard/Documents/collection_outils-1/images/outils 37.jpg",
     description: "hachoire de boucherie"
   },
   {
@@ -119,7 +119,7 @@ const MOCK_PRODUCTS: Product[] = [
     price: 49.99,
     category: "Mesuisier",
     rating: 4.6,
-    image: "/documents/collection_outtils-1/images/outils 38.jpg",
+    image: "/Users/reneguichard/Documents/collection_outils-1/images/outils 38.jpg",
     description: "vilbrequin de mesuisier"
   }
 ];
