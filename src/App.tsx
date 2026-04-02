@@ -16,111 +16,111 @@ interface Product {
 const MOCK_PRODUCTS: Product[] = [
   {
     id: "1",
-    name: "Wireless Bluetooth Headphones",
-    price: 79.99,
-    category: "Electronics",
+    name: "compas",
+    price: 1.0,
+    category: "outils de charpentier",
     rating: 4.5,
-    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
-    description: "High-quality wireless headphones with noise cancellation and 30-hour battery life."
+    image: "/documents/collection_outtils-1/images/outils 1 à 6.jpg",
+    description: "outils compats"
   },
   {
     id: "2",
-    name: "Organic Cotton T-Shirt",
+    name: "compas2",
     price: 24.99,
-    category: "Clothing",
+    category: "charpentier",
     rating: 4.2,
-    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop",
-    description: "Comfortable, breathable organic cotton t-shirt available in multiple colors."
+    image: "/documents/collection_outtils-1/images/outils 7 à 10.jpg",
+    description: "compas"
   },
   {
     id: "3",
-    name: "Smart Fitness Watch",
+    name: "compas3",
     price: 199.99,
-    category: "Electronics",
+    category: "charpentier",
     rating: 4.7,
-    image: "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=400&h=400&fit=crop",
-    description: "Advanced fitness tracking with heart rate monitor, GPS, and sleep tracking."
+    image: "/documents/collection_outtils-1/images/outils 11 à 15.jpg",
+    description: "outils compas"
   },
   {
     id: "4",
-    name: "Ceramic Coffee Mug",
+    name: "Haches",
     price: 12.99,
-    category: "Home & Kitchen",
+    category: "bucheron",
     rating: 4.3,
-    image: "https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?w=400&h=400&fit=crop",
-    description: "Handcrafted ceramic mug perfect for your morning coffee or afternoon tea."
+    image: "/documents/collection_outtils-1/images/outils 16 à 21.jpg",
+    description: "outils haches"
   },
   {
     id: "5",
-    name: "Leather Crossbody Bag",
+    name: "Canne Compagnon",
     price: 89.99,
-    category: "Accessories",
+    category: "Accessories Compagnons",
     rating: 4.6,
-    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop",
-    description: "Premium leather crossbody bag with adjustable strap and multiple compartments."
+    image: "/documents/collection_outtils-1/images/outils 22.jpg",
+    description: "Canne de compagnon"
   },
   {
     id: "6",
-    name: "Yoga Mat",
+    name: "",
     price: 34.99,
-    category: "Sports & Outdoors",
+    category: "outils ebeniste",
     rating: 4.4,
-    image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=400&fit=crop",
-    description: "Non-slip yoga mat with extra cushioning and carrying strap included."
+    image: "/documents/collection_outtils-1/images/outils 23.jpg",
+    description: "Rabbot"
   },
   {
     id: "7",
-    name: "Stainless Steel Water Bottle",
+    name: "Cerpes grande de taille",
     price: 19.99,
-    category: "Sports & Outdoors",
+    category: "Bucherons",
     rating: 4.8,
-    image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop",
-    description: "Double-walled insulated water bottle keeps drinks cold for 24h or hot for 12h."
+    image: "/documents/collection_outtils-1/images/outils 24.jpg",
+    description: "Cerpe de bucherons"
   },
   {
     id: "8",
-    name: "Wireless Phone Charger",
+    name: "Rabot sabot",
     price: 29.99,
-    category: "Electronics",
+    category: "ebeniste",
     rating: 4.1,
-    image: "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?w=400&h=400&fit=crop",
-    description: "Fast wireless charging pad compatible with all Qi-enabled devices."
+    image: "/documents/collection_outtils-1/images/outils 25.jpg",
+    description: "rabot en forme de sabot"
   },
   {
     id: "9",
-    name: "Canvas Sneakers",
+    name: "Compas tonnelier",
     price: 59.99,
-    category: "Clothing",
+    category: "Tonnelier",
     rating: 4.3,
-    image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=400&fit=crop",
-    description: "Classic canvas sneakers with comfortable sole and timeless design."
+    image: "/documents/collection_outtils-1/images/outils 26.jpg",
+    description: "compats de tonnelier"
   },
   {
     id: "10",
-    name: "Reading Lamp",
+    name: "Boitoirs",
     price: 45.99,
-    category: "Home & Kitchen",
+    category: "Mareéhal férrant",
     rating: 4.5,
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
-    description: "Adjustable LED reading lamp with dimmer control and USB charging port."
+    image: "/documents/collection_outtils-1/images/outils 27 à 36.jpg",
+    description: "Boutoires outils pour  maréchal férrant"
   },
   {
     id: "11",
-    name: "Backpack",
+    name: "hachoire de boucherie",
     price: 69.99,
-    category: "Accessories",
+    category: "Boucherie",
     rating: 4.4,
-    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop",
-    description: "Durable backpack with laptop compartment and water-resistant exterior."
+    image: "/documents/collection_outtils-1/images/outils 37.jpg",
+    description: "hachoire de boucherie"
   },
   {
     id: "12",
-    name: "Bluetooth Speaker",
+    name: "vilbrequin",
     price: 49.99,
-    category: "Electronics",
+    category: "Mesuisier",
     rating: 4.6,
-    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop",
-    description: "Portable Bluetooth speaker with 360-degree sound and 12-hour battery life."
+    image: "/documents/collection_outtils-1/images/outils 38.jpg",
+    description: "vilbrequin de mesuisier"
   }
 ];
 
